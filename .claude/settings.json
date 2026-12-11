@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "c2y-y4r2-alt-mkt": {
+      "source": {
+        "source": "github",
+        "repo": "ngonhuy-researcher/c2y-y4r2-alt-mkt"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "c2y-y4r2-clplug@c2y-y4r2-alt-mkt": true
+  }
+}
